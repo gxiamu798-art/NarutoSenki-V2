@@ -10,6 +10,8 @@ English (includes **Linux, Windows, Android, macOS** build steps): **[Doc/README
 
 ## Download
 
+**Latest release: v2.1.6-fix** 👉 [下载页 / Download page](RELEASE-v2.1.6-fix.md)
+
 Click here 👉 [Google Drive](https://drive.google.com/drive/folders/1addvZRBvPBGDJtiLdzMWgd6C_qiVS3Lt?usp=sharing)
 
 ### Special
